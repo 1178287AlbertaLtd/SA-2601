@@ -12,14 +12,17 @@
 
 ### 2. Chronograph Controls / 计时功能操作
 * **Start / Stop / Resume (启动 / 停止 / 继续)**: 
-  * Single-press **Volume Down**.
-  * *单击音量下键。*
+  * Single-click **Start/Stop button**.
+  * *单击启动/停止键。*
 * **Flyback (飞返计时)**: 
-  * Single-press **Volume Up** (while running).
-  * *计时运行状态下，单击音量上键。*
+  * Single-press **Flyback/Reset** (while running).
+  * *计时运行状态下，单击飞返/重置键。*
+* **Stop (计时停止)**: 
+  * Double-click **Start/Stop button** (when running).
+  * *计时运作状态下，双击启动/停止键。*
 * **Reset (计时归零)**: 
-  * Double-press **Volume Down** (when stopped).
-  * *计时停止状态下，双击音量下键。*
+  * Double-click **Flyback/Reset** (when stopped).
+  * *计时停止状态下，双击飞返/重置键。*
 
 ---
 
