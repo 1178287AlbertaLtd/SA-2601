@@ -5,24 +5,21 @@
 
 ## 📖 User Instructions / 用户指南
 
+Use the on-screen buttons for GMT and chronograph controls. The iPhone’s volume buttons no longer control these functions.  
+GMT 和计时均通过屏幕按钮操作，iPhone 的实体音量键不再控制这些功能。
+
 ### 1. GMT Function / GMT 指针
-* **Advance GMT hand by one hour**: 
-  * Double-press **Volume Up** (only when chronograph is NOT running).
-  * *在计时功能未启动状态下，双击音量上键可使 GMT 指针前进一小时。*
+* Tap the on-screen **GMT** button to advance the GMT hand by one hour.
+* 点击屏幕上的 **GMT** 按钮，GMT 指针前进一小时。
 
 ### 2. Chronograph Controls / 计时功能操作
-* **Start / Stop / Resume (启动 / 停止 / 继续)**: 
-  * Single-click **Start/Stop button**.
-  * *单击启动/停止键。*
-* **Flyback (飞返计时)**: 
-  * Single-press **Flyback/Reset** (while running).
-  * *计时运行状态下，单击飞返/重置键。*
-* **Stop (计时停止)**: 
-  * Double-click **Start/Stop button** (when running).
-  * *计时运作状态下，双击启动/停止键。*
-* **Reset (计时归零)**: 
-  * Double-click **Flyback/Reset** (when stopped).
-  * *计时停止状态下，双击飞返/重置键。*
+| Action / 功能 | On-screen operation / 屏幕操作 |
+| --- | --- |
+| Start or resume / 启动或继续 | Tap **Start/Stop** once when stopped. / 计时停止时，单击 **Start/Stop**。 |
+| Split toggle / 切换追针 | Tap **Start/Stop** once while running. / 计时运行时，单击 **Start/Stop**。 |
+| Stop / 停止 | Double-tap **Start/Stop** while running. / 计时运行时，双击 **Start/Stop**。 |
+| Flyback restart / 飞返重启 | Tap **Flyback/Reset** once while running. / 计时运行时，单击 **Flyback/Reset**。 |
+| Reset to zero / 归零 | Double-tap **Flyback/Reset** when stopped. / 计时停止时，双击 **Flyback/Reset**。 |
 
 ---
 
