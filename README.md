@@ -1,57 +1,69 @@
-# SA-2601
-### iOS App Technical Support & Documentation
+# Silva-Arcana | SA2601
+
+A multi-platform digital timepiece inspired by classical horology. Explore a live mechanical-style chronograph, astronomical indications, a location-aware Polit globe, and an educational marine navigation dial.
+
+Silva-Arcana is a software simulation and educational display. It does not represent a physical watch movement or replace navigational instruments.
+
+## Explore the dials
+
+- **Main dial and chronograph** — Read the current time and operate the chronograph with the on-screen controls.
+- **Astronomical dial** — Explore the Sun, Moon, zodiac, and day-night indications, with a guide to the historic Prague astronomical clock.
+- **Polit dial** — View the globe and tracked aircraft and spaceflight markers. GMT advances the day-night preview.
+- **Marine dial** — Explore solar azimuth and altitude, local mean time (LMT), Greenwich mean time (GMT), sunrise and sunset, and instructional longitude and latitude calculations. The Astrolabe control opens a historical observing demonstration.
+
+The marine calculations are presented for learning. The app derives its displayed position from device location when available and uses Greenwich Observatory as a fallback. Its solar readings and reconstructed latitude are calculated from that position; they are not independent sextant observations or a navigational fix. The guide explains how mariners historically determined longitude with a marine chronometer, how latitude can be found from measured celestial altitude, and how stars can aid navigation at night.
+
+## Controls by platform
+
+### iPhone and iPad
+Use the on-screen controls to switch movements and dials, adjust GMT, open **How to Use**, and operate the chronograph. The help content follows the selected app language.
+
+### Mac
+Use the on-screen controls. The GMT control advances the GMT setting and moves the main dial’s GMT hand with it. **How to Use** covers the main dial, chronograph, and whichever astronomical dial is selected.
+
+### Apple TV
+Use the Siri Remote directional buttons to move focus; the selected control is marked with an orange highlight. Press Select to activate it. The Play/Pause control starts, pauses, or resumes the chronograph; a quick double-click resets it. In **How to Use**, choose a language and use Up/Down to move between pages.
+
+### visionOS
+View the spatial timepiece from either side and use its spatial controls to switch movements and dials, adjust GMT, and open **How to Use**. The guide explains all displayed dials and updates to the selected dial.
+
+## Language and location
+
+The app starts in the device’s preferred language where a translation is available. If you choose a language in the app’s guide, that selection is remembered. Location access is optional; when location is unavailable, Greenwich Observatory is used for the displayed position.
+
+## Support
+
+For help, questions, or feedback, email **1178287albertaltd@gmail.com** or [open an issue on GitHub](https://github.com/1178287AlbertaLtd/SA-2601/issues).
 
 ---
 
-## 📖 User Instructions / 用户指南
+## 简体中文
 
-Use the on-screen buttons for GMT and chronograph controls. The iPhone’s volume buttons no longer control these functions.  
-GMT 和计时均通过屏幕按钮操作，iPhone 的实体音量键不再控制这些功能。
+**Silva-Arcana（SA2601）** 是一款多平台数字时计模拟作品，以传统高级制表为灵感，呈现动态机械风格计时盘、天文显示、Polit 地球仪和航海天文教学盘。它是软件模拟与科普展示，不代表实体机芯，也不能替代航海仪器。
 
-### 1. GMT Function / GMT 指针
-* Tap the on-screen **GMT** button to advance the GMT hand by one hour.
-* 点击屏幕上的 **GMT** 按钮，GMT 指针前进一小时。
+### 表盘与功能
 
-### 2. Chronograph Controls / 计时功能操作
-| Action / 功能 | On-screen operation / 屏幕操作 |
-| --- | --- |
-| Start or resume / 启动或继续 | Tap **Start/Stop** once when stopped. / 计时停止时，单击 **Start/Stop**。 |
-| Split toggle / 切换追针 | Tap **Start/Stop** once while running. / 计时运行时，单击 **Start/Stop**。 |
-| Stop / 停止 | Double-tap **Start/Stop** while running. / 计时运行时，双击 **Start/Stop**。 |
-| Flyback restart / 飞返重启 | Tap **Flyback/Reset** once while running. / 计时运行时，单击 **Flyback/Reset**。 |
-| Reset to zero / 归零 | Double-tap **Flyback/Reset** when stopped. / 计时停止时，双击 **Flyback/Reset**。 |
+- **主表盘与计时盘**：查看时间并使用屏幕控制键操作计时。
+- **天文盘**：查看太阳、月亮、黄道和昼夜显示，并了解布拉格天文钟。
+- **Polit 盘**：查看地球仪以及飞机、航天器等轨迹标记；GMT 键可推进昼夜预览。
+- **航海盘**：查看太阳方位角与高度角、LMT、GMT、日出日落，以及经度和纬度的教学计算。星盘按键会打开历史观测演示。
 
----
+航海计算用于科普演示。应用优先使用设备定位；定位不可用时使用格林尼治天文台的位置。盘面太阳读数和反算纬度均由该位置计算得出，并非真实六分仪观测或独立导航定位。使用说明会介绍航海钟测经度、根据天体高度测纬度，以及夜间利用星空辅助定位的历史方法。
 
-## ⚙️ About Cal. 2601 / 关于机芯 2601
-*A design inspired by the timeless craftsmanship of Vallée de Joux.*
-*一个向汝拉山谷的传统工艺致敬的作品。*
+### 各平台操作
 
-### 1. The Pursuit of Precision / 追求精准
-The quest for chronometric precision begins with the mastery of energy. Cal. 2601 simulates the prestigious **Constant-Force Escapement**. By harnessing the elastic instability of a microscopic steel filament (Buckling Force), the system converts erratic energy into constant pulses.
-计时精度的极致，始于对能量的掌控。Cal. 2601 模拟了高级制表界梦寐以求的“恒定动力擒纵系统”。通过驾驭微型钢丝的“压杆失稳”原理，我们将波动的能量转化为恒定的脉冲。
+- **iPhone 和 iPad**：使用屏幕按键切换机芯和盘面、调整 GMT、打开使用说明并操作计时盘。
+- **Mac**：使用屏幕控制键；GMT 键会同步推进主表盘的 GMT 指针。使用说明介绍主表盘、计时盘和当前选择的天文盘。
+- **Apple TV**：使用 Siri Remote 方向键移动焦点，橙色高亮表示当前选中，按 Select 执行。Play/Pause 单击可启动、暂停或继续计时，快速双击可归零。使用说明支持语言选择和上下翻页。
+- **visionOS**：可从空间时计的正反两面观看，并使用空间控制键切换机芯、盘面、GMT 和使用说明。使用说明会介绍当前显示的盘面。
 
-### 2. Technical Insight / 技术洞察
-* **The Power Loss Dilemma**: Torque peaks when fully wound but drops significantly as it nears exhaustion.
-* **Amplitude Fluctuation**: Inconsistent energy flow causes the balance wheel's amplitude to vary.
-* **The Role of Constant Force**: It functions as a secondary regulator to ensure steady impulse.
-* **动力流失困境**：主发条扭矩在满弦时达到顶峰，随之逐渐衰减。
-* **摆幅波动**：不稳定的能量流导致摆轮摆幅变化。
-* **恒定动力的角色**：作为二次调节器，确保传递至擒纵系统的动力始终如一。
+应用默认跟随设备首选语言（有对应翻译时）；在说明中手动选择的语言会被记住。定位权限为可选；无法取得设备位置时，应用使用格林尼治天文台作为位置回退。
 
-### 3. The Physics of Buckling / 压杆失稳原理
-Consider a microscopic filament. When it reaches a **Critical Load**, it undergoes Buckling. Once in a buckled state, it exerts a nearly uniform force regardless of input fluctuations. 
-想象一根微型柔性细丝，达到“临界载荷”时发生“屈曲”。一旦进入屈曲状态，无论输入能量如何波动，细丝提供的力几乎是恒定的。
+### 技术支持
 
-### 4. Beyond the Physical Limits / 超越物理极限
-While pairing a filament-based constant force escapement with a rotating Tourbillon is nearly impossible in classical physics, Cal. 2601 allows them to coexist in perfect equilibrium through digital craftsmanship.
-尽管物理法则使得细丝恒定动力与旋转陀飞轮在现实中难以结合，但数字技术让这种不可能成为了可能。
+问题、意见或建议请发送邮件至 **1178287albertaltd@gmail.com**，或在 [GitHub 提交 issue](https://github.com/1178287AlbertaLtd/SA-2601/issues)。
 
 ---
 
-## 📬 Contact & Support / 联系方式
-For technical inquiries or feedback, please contact:
-**1178287albertaltd@gmail.com**
-
-*Designed and developed in Calgary, Alberta.*
-*© 2026 Silva Arcana. All rights reserved.*
+Designed and developed in Calgary, Alberta.  
+© 2026 Silva Arcana. All rights reserved.
